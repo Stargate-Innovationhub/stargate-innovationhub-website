@@ -13,4 +13,5 @@ Archiv/
 
 
 # Lokale Claude-Code-Konfiguration
-.claude/
+.claude/*
+!.claude/CLAUDE.md

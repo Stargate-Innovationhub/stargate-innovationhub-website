@@ -11,7 +11,8 @@
 | Produkt | Beschreibung | Links |
 |---------|--------------|-------|
 | **SmokeLess** | Rauchen-aufhören App mit personalisierten Reduktionsplänen | [iOS](https://apps.apple.com/app/id6754508949) · [Android](https://play.google.com/store/apps/details?id=com.myquitly.quitsmoking) |
-| **ForeverTold** | Lebensgeschichten bewahren – Audio zu Büchern/Hörbüchern | [iOS](https://apps.apple.com/app/forevertold) · [Android](https://play.google.com/store/apps/details?id=app.forevertold) |
+| **My Weddy** | Hochzeitswebsite und Planung | [my-weddy.com](https://my-weddy.com) |
+| **My Wishlists** | Wunschlisten zum Teilen | [my-wishlists.com](https://my-wishlists.com) |
 
 ---
 
@@ -65,15 +66,14 @@ python3 -m http.server 8000
 ├── products/               # Produktseiten (DE)
 │   ├── index.html
 │   ├── smokeless/
-│   └── forevertold/
+│   ├── weddy/
+│   └── wishlists/
 ├── legal/                  # Rechtliche Seiten (DE)
 ├── css/styles.css          # Einheitliches Stylesheet
 ├── js/main.js              # Shared JavaScript
 ├── images/                 # Alle Bilder
 └── _original/              # Archiv (nicht bearbeiten!)
 ```
-
-📄 Detaillierte Struktur: Siehe [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md)
 
 ---
 
@@ -93,11 +93,10 @@ python3 -m http.server 8000
 | Datei | Beschreibung |
 |-------|--------------|
 | [README.md](README.md) | Diese Datei – Projekt-Übersicht |
-| [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md) | Detaillierte Ordnerstruktur |
 | [CHANGELOG.md](CHANGELOG.md) | Versionshistorie |
 | [IONOS_GITHUB_SETUP.md](IONOS_GITHUB_SETUP.md) | Deployment-Anleitung |
 | [REDIRECT_PLAN.md](REDIRECT_PLAN.md) | URL-Weiterleitungsplan |
-| [.cursorrules](.cursorrules) | AI-Projekt-Konventionen |
+| `.claude/CLAUDE.md` | Regeln für die Arbeit am Projekt |
 
 ---
 
@@ -109,7 +108,8 @@ python3 -m http.server 8000
 |------|-----|------------|
 | Brand | `#62c9f3` | Stargate Hauptfarbe |
 | SmokeLess | `#20C997` | Produkt-Akzent |
-| ForeverTold | `#E07A5F` | Produkt-Akzent |
+| My Weddy | `#A78B7B` | Produkt-Akzent |
+| My Wishlists | `#C25A2E` | Produkt-Akzent |
 | Background | `#0A0A0F` | Dark Theme Basis |
 
 ### CSS-Variablen
@@ -118,7 +118,8 @@ python3 -m http.server 8000
 /* Farben */
 var(--color-brand)
 var(--color-smokeless)
-var(--color-forevertold)
+var(--color-weddy)
+var(--color-wishlists)
 
 /* Spacing */
 var(--space-1) ... var(--space-32)
@@ -163,7 +164,7 @@ seo: Structured Data ergänzt
 - **Pfade:** Immer absolut (`/css/styles.css`)
 - **Variablen:** CSS Custom Properties nutzen
 
-📄 Vollständige Regeln: Siehe [.cursorrules](.cursorrules)
+📄 Vollständige Regeln: Siehe `.claude/CLAUDE.md`
 
 ---
 
