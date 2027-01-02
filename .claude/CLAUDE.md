@@ -1,6 +1,6 @@
 # Stargate Innovationhub Website
 
-Firmenwebsite unter stargate-innovationhub.com. Reines HTML, CSS und JavaScript, ohne Framework, Build oder npm. Produkte auf der Seite: SmokeLess, My Weddy, My Wishlists.
+Firmenwebsite unter stargate-innovationhub.com. Reines HTML, CSS und JavaScript, ohne Framework, Build oder npm. Produkte auf der Seite: My Smoky (früher SmokeLess), My Weddy, My Wishlists.
 
 Diese Datei liegt mit Absicht in `.claude/`: Alles im Hauptordner geht mit der Website online, Punkt-Ordner nicht.
 
@@ -23,7 +23,7 @@ Diese Datei liegt mit Absicht in `.claude/`: Alles im Hauptordner geht mit der W
 - Pfade absolut (`/css/styles.css`), Dateinamen in kebab-case, CSS-Klassen nach BEM.
 - Farben, Abstände und Schriften nur über die Variablen in `:root`. Kein `!important`, keine neuen Schriften.
 - Neue Seite: ähnliche Seite als Vorlage, dann Titel, Beschreibung, `canonical`, `hreflang`, Cookie-Banner und `sitemap.xml`.
-- Rechtstexte und Aussagen über die Apps nicht erfinden. Die App „SmokeLess“ heißt ab Version 4.0 „My Smoky“; auf der Seite erst umbenennen, wenn Florian es sagt.
+- Rechtstexte und Aussagen über die Apps nicht erfinden. Die App „SmokeLess“ heißt ab Version 4.0 „My Smoky“; die Adresse `/products/smokeless/` und die Anker `#smokeless` bleiben, weil alte Links darauf zeigen.
 - `products/smokeless/reset-password.html` (DE und EN) nicht löschen oder umbenennen, ohne zu prüfen, ob noch Mails oder Apps darauf verweisen.
 
 ## Ansehen

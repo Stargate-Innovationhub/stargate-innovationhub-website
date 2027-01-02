@@ -10,7 +10,7 @@
 
 | Produkt | Beschreibung | Links |
 |---------|--------------|-------|
-| **SmokeLess** | Rauchen-aufhören App mit personalisierten Reduktionsplänen | [iOS](https://apps.apple.com/app/id6754508949) · [Android](https://play.google.com/store/apps/details?id=com.myquitly.quitsmoking) |
+| **My Smoky** (früher SmokeLess) | Rauchen-aufhören-App, eigene Website [my-smoky.com](https://my-smoky.com) | [iOS](https://apps.apple.com/app/id6754508949) · [Android](https://play.google.com/store/apps/details?id=com.myquitly.quitsmoking) |
 | **My Weddy** | Hochzeitswebsite und Planung | [my-weddy.com](https://my-weddy.com) |
 | **My Wishlists** | Wunschlisten zum Teilen | [my-wishlists.com](https://my-wishlists.com) |
 
@@ -107,7 +107,7 @@ python3 -m http.server 8000
 | Name | Hex | Verwendung |
 |------|-----|------------|
 | Brand | `#62c9f3` | Stargate Hauptfarbe |
-| SmokeLess | `#20C997` | Produkt-Akzent |
+| My Smoky | `#D2BE96` | Produkt-Akzent |
 | My Weddy | `#A78B7B` | Produkt-Akzent |
 | My Wishlists | `#C25A2E` | Produkt-Akzent |
 | Background | `#0A0A0F` | Dark Theme Basis |
@@ -117,7 +117,7 @@ python3 -m http.server 8000
 ```css
 /* Farben */
 var(--color-brand)
-var(--color-smokeless)
+var(--color-my-smoky)
 var(--color-weddy)
 var(--color-wishlists)
 

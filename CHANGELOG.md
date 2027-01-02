@@ -14,6 +14,11 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.0.0/).
 - `CHANGELOG.md` für Versionshistorie
 - `PROJECT_STRUCTURE.md` mit detaillierter Ordnerstruktur
 
+### Geändert
+- Die App „SmokeLess“ heißt auf der ganzen Website „My Smoky“ (Deutsch und Englisch), mit neuem Icon, neuen Farben und Links zu my-smoky.com
+- Produktseite auf eine kurze Vorstellung gekürzt, die Adresse `/products/smokeless/` bleibt
+- Datenschutz und AGB verweisen für My Smoky auf die Texte auf my-smoky.com
+
 ---
 
 ## [1.0.0] - 2026-01-05
