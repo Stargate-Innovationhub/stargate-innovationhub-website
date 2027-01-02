@@ -1919,6 +1919,11 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: var(--radius-xl);
 }
 
+/* Bildschirm aus einem Telefonrahmen geschnitten: Ecken wie am Gerät */
+.demo-card__screen--phone {
+    border-radius: 30px;
+}
+
 /* Countdown Demo */
 .countdown-demo {
     text-align: center;
