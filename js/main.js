@@ -113,6 +113,47 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(el);
     });
     
+    // Hero der Startseite: Aufnahmen laufen nur im Sichtbereich und lassen sich anhalten
+    const heroStage = document.querySelector('.hero-stage');
+    if (heroStage) {
+        const heroVideos = Array.from(heroStage.querySelectorAll('video'));
+        const heroToggle = heroStage.querySelector('[data-hero-toggle]');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let heroPaused = reduceMotion.matches;
+        let heroInView = false;
+
+        const syncHero = () => {
+            heroVideos.forEach(video => {
+                if (!heroPaused && heroInView) {
+                    const started = video.play();
+                    if (started && typeof started.catch === 'function') {
+                        started.catch(() => {});
+                    }
+                } else {
+                    video.pause();
+                }
+            });
+            if (heroToggle) {
+                heroToggle.textContent = heroPaused ? heroToggle.dataset.labelPlay : heroToggle.dataset.labelPause;
+            }
+        };
+
+        if (heroToggle) {
+            heroToggle.hidden = false;
+            heroToggle.addEventListener('click', () => {
+                heroPaused = !heroPaused;
+                syncHero();
+            });
+        }
+
+        new IntersectionObserver((entries) => {
+            heroInView = entries[0].isIntersecting;
+            syncHero();
+        }, { threshold: 0.15 }).observe(heroStage);
+
+        syncHero();
+    }
+
     // Note: Active nav links are set directly in HTML with the 'active' class
     // No dynamic JavaScript is needed for main navigation highlighting
     

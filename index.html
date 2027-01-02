@@ -112,10 +112,39 @@
     </header>
     
     <!-- Intro -->
-    <section class="studio-intro">
-        <div class="container">
-            <h1 class="studio-intro__title">App-Studio aus Wiesbaden</h1>
-            <p class="studio-intro__lede">Wir entwickeln eigene Apps und betreiben sie selbst. Drei gibt es für iPhone und Android, zwei davon auch im Browser.</p>
+    <section class="studio-intro studio-intro--stage">
+        <div class="container studio-intro__layout">
+            <div class="studio-intro__copy">
+                <h1 class="studio-intro__title">App-Studio aus Wiesbaden</h1>
+                <p class="studio-intro__lede">Wir entwickeln eigene Apps und betreiben sie selbst. Drei gibt es für iPhone und Android, zwei davon auch im Browser.</p>
+            </div>
+            <div class="hero-stage" role="group" aria-label="Die drei Apps in Bewegung">
+                <figure class="hero-phone hero-phone--my-smoky">
+                    <div class="hero-phone__frame">
+                        <video class="hero-phone__video" muted loop playsinline preload="none" poster="/images/hero-my-smoky.webp" width="440" height="954" aria-label="My Smoky: die Ansicht „Heute“ und die Hilfe bei Verlangen.">
+                            <source src="/videos/hero-my-smoky.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <figcaption class="hero-phone__name">My Smoky</figcaption>
+                </figure>
+                <figure class="hero-phone hero-phone--weddy">
+                    <div class="hero-phone__frame">
+                        <video class="hero-phone__video" muted loop playsinline preload="none" poster="/images/hero-my-weddy.webp" width="440" height="954" aria-label="My Weddy: eine Hochzeitswebsite, wie Gäste sie sehen.">
+                            <source src="/videos/hero-my-weddy.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <figcaption class="hero-phone__name">My Weddy</figcaption>
+                </figure>
+                <figure class="hero-phone hero-phone--wishlists">
+                    <div class="hero-phone__frame">
+                        <video class="hero-phone__video" muted loop playsinline preload="none" poster="/images/hero-my-wishlists.webp" width="440" height="954" aria-label="My Wishlists: ein Gast reserviert einen Wunsch.">
+                            <source src="/videos/hero-my-wishlists.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <figcaption class="hero-phone__name">My Wishlists</figcaption>
+                </figure>
+                <button type="button" class="hero-stage__toggle" data-hero-toggle data-label-pause="Bewegung anhalten" data-label-play="Bewegung abspielen" hidden>Bewegung anhalten</button>
+            </div>
         </div>
     </section>
 
@@ -124,7 +153,7 @@
         <div class="container">
             <h2 class="sr-only">Unsere Apps</h2>
             <div class="app-showcase__grid">
-                <article class="app-tile app-tile--my-smoky">
+                <article class="app-tile app-tile--plain app-tile--my-smoky">
                     <div class="app-tile__head">
                         <img src="/images/my-smoky-icon-512.png" alt="" class="app-tile__icon" width="56" height="56">
                         <div>
@@ -138,11 +167,8 @@
                         <a href="https://my-smoky.com/" class="app-tile__cta" target="_blank" rel="noopener noreferrer">Zur Website</a>
                         <a href="/products/smokeless/" class="app-tile__more">Kurz vorgestellt</a>
                     </div>
-                    <div class="app-tile__screen">
-                        <img src="/images/my-smoky-heute-de.webp" alt="Bildschirm „Heute“ in My Smoky mit dem Tagesziel." loading="lazy" width="640" height="1391">
-                    </div>
                 </article>
-                <article class="app-tile app-tile--weddy">
+                <article class="app-tile app-tile--plain app-tile--weddy">
                     <div class="app-tile__head">
                         <img src="/images/weddy-icon-512.png" alt="" class="app-tile__icon" width="56" height="56">
                         <div>
@@ -156,11 +182,8 @@
                         <a href="https://my-weddy.com/de" class="app-tile__cta" target="_blank" rel="noopener noreferrer">Zur Website</a>
                         <a href="/products/weddy/" class="app-tile__more">Kurz vorgestellt</a>
                     </div>
-                    <div class="app-tile__screen">
-                        <img src="/images/weddy-website-de.webp" alt="Hochzeitswebsite von Laura &amp; Ben in My Weddy." loading="lazy" width="640" height="1391">
-                    </div>
                 </article>
-                <article class="app-tile app-tile--wishlists">
+                <article class="app-tile app-tile--plain app-tile--wishlists">
                     <div class="app-tile__head">
                         <img src="/images/wishlists-icon-512.png" alt="" class="app-tile__icon" width="56" height="56">
                         <div>
@@ -173,9 +196,6 @@
                     <div class="app-tile__actions">
                         <a href="https://my-wishlists.com/" class="app-tile__cta" target="_blank" rel="noopener noreferrer">Zur Website</a>
                         <a href="/products/wishlists/" class="app-tile__more">Kurz vorgestellt</a>
-                    </div>
-                    <div class="app-tile__screen">
-                        <img src="/images/wishlists-liste-de.webp" alt="Wunschliste „Lenas 30. Geburtstag“ in My Wishlists." loading="lazy" width="640" height="1391">
                     </div>
                 </article>
             </div>

@@ -1646,3 +1646,110 @@ h1, h2, h3, h4, h5, h6 {
         padding: var(--space-10) 0;
     }
 }
+
+/* ========================================
+   Hero der Startseite: drei Apps in Bewegung
+   ======================================== */
+.studio-intro__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: center;
+    gap: var(--space-16);
+}
+
+.hero-stage {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--space-5);
+}
+
+.hero-phone {
+    --app-color: var(--color-text-secondary);
+}
+
+.hero-phone--my-smoky { --app-color: var(--color-my-smoky); }
+.hero-phone--weddy { --app-color: var(--color-weddy-light); }
+.hero-phone--wishlists { --app-color: var(--color-wishlists-light); }
+
+.hero-phone--my-smoky,
+.hero-phone--wishlists {
+    margin-top: var(--space-10);
+}
+
+.hero-phone__frame {
+    aspect-ratio: 440 / 954;
+    overflow: hidden;
+    background: var(--color-bg-card);
+    border: 5px solid var(--color-bg-elevated);
+    border-radius: 30px;
+    box-shadow: 0 0 0 1px var(--color-border-light), var(--shadow-xl);
+}
+
+.hero-phone__video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-phone__name {
+    margin-top: var(--space-4);
+    font-size: var(--font-size-sm);
+    text-align: center;
+    color: var(--app-color);
+}
+
+.hero-stage__toggle {
+    grid-column: 1 / -1;
+    justify-self: center;
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-stage__toggle:hover,
+.hero-stage__toggle:focus-visible {
+    color: var(--color-text-primary);
+}
+
+.app-tile--plain {
+    padding-bottom: var(--space-8);
+}
+
+@media (max-width: 1024px) {
+    .studio-intro__layout {
+        grid-template-columns: 1fr;
+        gap: var(--space-12);
+    }
+
+    .hero-stage {
+        max-width: 620px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-stage {
+        gap: var(--space-3);
+    }
+
+    .hero-phone--my-smoky,
+    .hero-phone--wishlists {
+        margin-top: var(--space-6);
+    }
+
+    .hero-phone__frame {
+        border-width: 3px;
+        border-radius: 18px;
+    }
+
+    .hero-phone__name {
+        margin-top: var(--space-3);
+        font-size: var(--font-size-xs);
+    }
+}
