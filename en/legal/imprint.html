@@ -18,9 +18,8 @@
     <meta name="theme-color" content="#62c9f3">
     
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
     
     <!-- Styles -->
     <link rel="stylesheet" href="/css/styles.css">
@@ -213,6 +212,7 @@
                         <a href="/en/legal/privacy.html" class="footer__link">Privacy Policy</a>
                         <a href="/en/legal/terms.html" class="footer__link">Terms of Service</a>
                         <a href="/en/legal/cookies.html" class="footer__link">Cookie Policy</a>
+                        <a href="#cookie-modal" class="footer__link" data-cookie-settings>Cookie settings</a>
                         <a href="/en/legal/disclaimer.html" class="footer__link">Disclaimer</a>
                     </div>
                 </div>
@@ -231,7 +231,7 @@
         <div class="cookie-banner__content">
             <div class="cookie-banner__text">
                 <h4>Cookie Notice</h4>
-                <p>We only use cookies to anonymously analyze how our website is used. By clicking "Allow" you consent to this.</p>
+                <p>With your permission we use Google Analytics to see how our website is used. This sets cookies and sends data to Google.</p>
                 <div class="cookie-banner__links">
                     <a href="/en/legal/privacy.html">Privacy Policy</a> | 
                     <a href="/en/legal/imprint.html">Imprint</a> | 
@@ -240,7 +240,7 @@
                 </div>
             </div>
             <div class="cookie-banner__buttons">
-                <button id="cookie-reject" class="cookie-btn cookie-btn--secondary">Decline</button>
+                <button id="cookie-reject" class="cookie-btn cookie-btn--primary">Decline</button>
                 <button id="cookie-settings" class="cookie-btn cookie-btn--secondary">More Details</button>
                 <button id="cookie-accept" class="cookie-btn cookie-btn--primary">Allow</button>
             </div>

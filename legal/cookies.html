@@ -20,9 +20,8 @@
     <meta name="theme-color" content="#62c9f3">
     
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
     
     <!-- Styles -->
     <link rel="stylesheet" href="/css/styles.css">
@@ -129,7 +128,6 @@
                 <section class="legal-section">
                     <h2>4. Dienste anderer Anbieter</h2>
                     <ul>
-                        <li><strong>Google Fonts:</strong> Die Schriftarten dieser Website werden von Servern von Google geladen. Dabei erhält Google Ihre IP-Adresse. Cookies werden dafür nach Angaben von Google nicht gesetzt.</li>
                         <li><strong>Links zu App-Stores und zu unseren Apps:</strong> Erst wenn Sie einen solchen Link anklicken, gelangen Sie zum jeweiligen Anbieter. Dort gelten dessen eigene Cookie- und Datenschutzhinweise.</li>
                     </ul>
                 </section>
@@ -145,9 +143,8 @@
 
                     <h3>5.2 Auswahl ändern oder Einwilligung widerrufen</h3>
                     <p>
-                        Sie können Ihre Einwilligung jederzeit widerrufen. Löschen Sie dazu in Ihrem Browser die Cookies und die
-                        Website-Daten für stargate-innovationhub.com. Beim nächsten Besuch erscheint der Cookie-Hinweis erneut,
-                        und Sie können neu wählen.
+                        Über den Link „Cookie-Einstellungen" am Ende jeder Seite können Sie Ihre Auswahl jederzeit ändern oder
+                        Ihre Einwilligung widerrufen. Bei einem Widerruf löschen wir die Analyse-Cookies.
                     </p>
 
                     <h3>5.3 Browser-Einstellungen</h3>
@@ -232,6 +229,7 @@
                         <a href="/legal/privacy.html" class="footer__link">Datenschutz</a>
                         <a href="/legal/terms.html" class="footer__link">AGB</a>
                         <a href="/legal/cookies.html" class="footer__link">Cookies</a>
+                        <a href="#cookie-modal" class="footer__link" data-cookie-settings>Cookie-Einstellungen</a>
                         <a href="/legal/disclaimer.html" class="footer__link">Haftungsausschluss</a>
                     </div>
                 </div>
@@ -250,7 +248,7 @@
         <div class="cookie-banner__content">
             <div class="cookie-banner__text">
                 <h4>Cookie-Hinweis</h4>
-                <p>Wir nutzen Cookies nur, um die Nutzung unserer Website anonym zu analysieren. Mit Klick auf "Erlauben" stimmst du dem zu.</p>
+                <p>Mit deiner Erlaubnis nutzen wir Google Analytics, um zu sehen, wie unsere Website genutzt wird. Dabei werden Cookies gesetzt und Daten an Google übertragen.</p>
                 <div class="cookie-banner__links">
                     <a href="/legal/privacy.html">Datenschutz</a> | 
                     <a href="/legal/imprint.html">Impressum</a> | 
@@ -259,7 +257,7 @@
                 </div>
             </div>
             <div class="cookie-banner__buttons">
-                <button id="cookie-reject" class="cookie-btn cookie-btn--secondary">Ablehnen</button>
+                <button id="cookie-reject" class="cookie-btn cookie-btn--primary">Ablehnen</button>
                 <button id="cookie-settings" class="cookie-btn cookie-btn--secondary">Weitere Details</button>
                 <button id="cookie-accept" class="cookie-btn cookie-btn--primary">Erlauben</button>
             </div>

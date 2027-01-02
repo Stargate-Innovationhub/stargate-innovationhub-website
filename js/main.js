@@ -252,6 +252,15 @@ window.StargateHub = {
         });
     }
     
+    // Open settings again from the footer link ("Cookie-Einstellungen")
+    document.querySelectorAll('[data-cookie-settings]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+            event.preventDefault();
+            hideBanner();
+            showModal();
+        });
+    });
+
     // Close modal
     if (modalCloseBtn) {
         modalCloseBtn.addEventListener('click', hideModal);

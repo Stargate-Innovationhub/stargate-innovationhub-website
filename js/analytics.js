@@ -110,6 +110,23 @@ function initAnalytics() {
 }
 
 /**
+ * Delete the Google Analytics cookies (_ga, _ga_<ID>) for this host and its parent domains
+ */
+function clearAnalyticsCookies() {
+    const names = document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n === '_ga' || n.startsWith('_ga_'));
+    const parts = window.location.hostname.split('.');
+    const domains = [''];
+    for (let i = 0; i < parts.length - 1; i++) {
+        domains.push('.' + parts.slice(i).join('.'));
+    }
+    names.forEach((name) => {
+        domains.forEach((domain) => {
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (domain ? '; domain=' + domain : '');
+        });
+    });
+}
+
+/**
  * Re-initialize analytics when consent changes
  * Call this function when user updates cookie preferences
  */
@@ -125,6 +142,11 @@ function updateAnalyticsConsent() {
         window.dataLayer = [];
     }
     window.gtag = undefined;
+
+    // Without consent, remove the Google Analytics cookies that were set earlier
+    if (!hasAnalyticsConsent()) {
+        clearAnalyticsCookies();
+    }
 
     // Re-initialize based on new consent
     setTimeout(() => {
